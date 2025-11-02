@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOB READY</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+<body>
+    
+
+    <!-- navbar -->
+    <div class="navbar">
+        
+        <div class="container nav-container d-flex justify-content-between align-items-center">
+
+            <div class="nav-logo">
+                <img src="./img/logo.png" alt="">
+            </div>
+
+            <div class="nav-links d-flex gap-3 d-lg-flex d-md-none d-none d-xs-none">
+                <a href="">Home</a>
+                <a href="">Category</a>
+                <a href="">Shop</a>
+                <a href="">Blog</a>
+                <a href="">Page</a>
+            </div>
+
+            <form action="" class="search d-flex">
+                <input type="search" name="search-bar" class="search-b" id="search-bar" placeholder="Search...">
+                <i class="fa-solid fa-magnifying-glass" style="color: #FFFFFF;"></i>
+            </form>
+
+            <div class="nav-ico d-flex gap-3">
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+            <!-- offcanvas -->
+            
+                    <button class="navbar-toggler display-lg-none display-md-none " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">SOB READY</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Category</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Shop</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Page</a>
+                            </li>
+                            
+                        </ul>
+                        
+                    </div>
+
+                </div>
+            <!-- offcanvas -->
+
+        </div>
+
+    </div>
+    <!-- navbar end -->
+
+
+    <!-- header -->
+    <div class="header">
+
+        <div class="container header-body">
+
+            <div class="row header-r">
+
+                <div class="col h-texts d-flex flex-column gap-3">
+                    <h1>All You Need For Perfect Breakfast</h1>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500</p>
+
+                    <div class="h-btn d-flex gap-4">
+                        <a href=""><button class="buynow">BUY NOW</button></a>
+                        <a href=""><button class="seemore">SEE MORE</button></a>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 head-img">
+                    <img src="./img/sushi.png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- header -->
+
+
+    <!-- foods -->
+    <div class="container food-cont d-flex justify-content-center align-items-center">
+        <div class="row foods">
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/fruit.png" alt="">
+                    <p>Fruits</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/vegetable.png" alt="">
+                    <p>Vegetables</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/fish.png" alt="">
+                    <p>Semi-finished</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/bakery.png" alt="">
+                    <p>Bakery</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/meat.png" alt="">
+                    <p>Meat</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/pasta.png" alt="">
+                    <p>Pasta</p>
+
+                </div>
+
+                <div class="col food d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+
+                    <img src="./img/cupcake.png" alt="">
+                    <p>Sweets</p>
+
+                </div>
+
+            </div>
+    </div>
+    <!-- foods end  -->
+
+
+    <!-- products -->
+    <div class="products">
+
+        <div class="container py-5">
+
+            <div class="products row g-1">
+
+            <!-- Chapdagi katta blok -->
+                <div class="col-md-3">
+                    <div class="box tall hero-card d-flex flex-column gap-2 justify-content-center align-items-center text-center">
+                        <img src="./img/probooking.png" alt="">
+                        <div class="hero-text">
+                            <h2>Fresh Vegetable</h2>
+                            <a href=""><button>Order Now</button></a>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- O‘ng tarafdagi ikki qator -->
+                <div class="col-md-9">
+
+                    <div class="row g-1 d-flex gap-2">
+
+                    <!-- Yuqori uzun blok -->
+                        <div class="col-12 text-center new-product sell-title">
+                            
+                            <h2><span></span>New Products<span></span></h2>
+                            
+                        </div>
+
+                        <!-- Pastki 3 ta teng blok -->
+                        <div class="col p-card d-flex flex-column align-items-center justify-content-center text-center">
+                            <div class="p-img">
+                                <img src="./img/bread.png" alt="">
+                            </div>
+                            <div class="p-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                                <div class="p-ico">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-rotate-right"></i>
+                                    <i class="fa-solid fa-heart"></i>
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                                <p>bakery bread viennoiserie...</p>
+                                <div class="p-price">
+                                    <h4><span>$40.00</span> <b>$30.00</b> (1kg)</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col p-card d-flex flex-column align-items-center justify-content-center text-center">
+                            <div class="p-img">
+                                <img src="./img/iceccream.png" alt="">
+                            </div>
+                            <div class="p-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                                <div class="p-ico">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-rotate-right"></i>
+                                    <i class="fa-solid fa-heart"></i>
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                                <p>ICE cream cones sundae...</p>
+                                <div class="p-price">
+                                    <h4><span>$20.00</span> <b>$10.00</b> (450ml)</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col p-card d-flex flex-column align-items-center justify-content-center text-center">
+                            <div class="p-img">
+                                <img src="./img/papaya.png" alt="">
+                            </div>
+                            <div class="p-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                                <div class="p-ico">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <i class="fa-solid fa-rotate-right"></i>
+                                    <i class="fa-solid fa-heart"></i>
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                                <p>Papaya seed auglis fruit...</p>
+                                <div class="p-price">
+                                    <h4><span>$45.00</span> <b>$35.00</b> (1.5kg)</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- products end -->
+
+
+    <!-- beef -->
+    <div class="beef">
+
+        <div class="container">
+
+            <div class="row  beef-row d-flex gap-3">
+
+                <div class="col beef-img">
+                    <img src="./img/beef.png" alt="">
+                </div>
+                
+                <div class="col beef-texts d-flex flex-column gap-3">
+                    <h1>Our Spiceal Service Fresh Beef</h1>
+                    <h4><b>$20.00</b> <span>$18.00</span></h4>
+
+                    <a href=""><button class="b-shopnow">SHOP NOW</button></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- beef end -->
+
+
+    <!-- market -->
+    <div class="market">
+
+        <div class="container d-flex flex-column align-items-center">
+
+            <div class="section-title">
+                <h2><span>Best Selling Product</span></h2>
+            </div>
+
+            <div class="market-links d-flex gap-5">
+                <a href="">Fruits</a>        
+                <a href="">Vegetable</a>        
+                <a href="">Meal</a>        
+                <a href="">Milk</a>        
+                <a href="">Cakes</a>
+                <a href="">Drinks</a>        
+            </div>
+
+        </div>
+
+        <div class="container market-cards">
+
+            <div class="row market-row d-flex gap-4">
+
+                <div class="col m-card d-flex flex-column align-items-center justify-content-center text-center gap-4">
+                    <div class="m-img">
+                        <img src="./img/bread.png" alt="">
+                    </div>
+                    <div class="m-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                        <div class="m-ico">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <p>bakery bread viennoiserie...</p>
+                        <div class="m-price">
+                            <h4><span>$40.00</span> <b>$30.00</b> (1kg)</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col m-card d-flex flex-column align-items-center justify-content-center text-center gap-4">
+                    <div class="m-img">
+                        <img src="./img/iceccream.png" alt="">
+                    </div>
+                    <div class="m-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                        <div class="m-ico">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <p>bakery bread viennoiserie...</p>
+                        <div class="m-price">
+                            <h4><span>$40.00</span> <b>$30.00</b> (1kg)</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col m-card d-flex flex-column align-items-center justify-content-center text-center gap-4">
+                    <div class="m-img">
+                        <img src="./img/salad.png" alt="">
+                    </div>
+                    <div class="m-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                        <div class="m-ico">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <p>bakery bread viennoiserie...</p>
+                        <div class="m-price">
+                            <h4><span>$40.00</span> <b>$30.00</b> (1kg)</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col m-card d-flex flex-column align-items-center justify-content-center text-center">
+                    <div class="m-img">
+                        <img src="./img/papaya.png" alt="">
+                    </div>
+                    <div class="m-card-items d-flex flex-column justify-content-center align-items-center gap-2">
+                        <div class="m-ico">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <p>bakery bread viennoiserie...</p>
+                        <div class="m-price">
+                            <h4><span>$40.00</span> <b>$30.00</b> (1kg)</h4>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container m-button d-flex align-items-center justify-content-center gap-5">
+
+            <div class="button-back">
+                <button><i class="fa-solid fa-backward"></i></button>
+            </div>
+
+            <div class="button-prev">
+                <button><i class="fa-solid fa-forward"></i></button>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- market end -->
+
+
+    <!-- order -->
+    <div class="orders">
+
+        <div class="container">
+
+            <div class="row order-row">
+
+                <div class="col order-card d-flex justify-content-end">
+                    <img class="order-img" src="./img/order.png" alt="">
+                </div>
+
+                <div class="col order-txt d-flex flex-column gap-3">
+                    <h1>Fresh Product Directly To Your Door With Free Delivery <img class="vector-h" src="./img/Vector.png" alt=""></h1>
+                    <p>There are many variations of passage Lorem Ipsum available, but te majority hav suffered alteration in some form, by injected humour</p>
+                    <div class="checkout d-flex gap-3">
+                        <p><i class="fa-solid fa-square-check disabled"></i>Free Delivery For All Order</p>
+                        <p><i class="fa-solid fa-square-check disabled"></i>Only Fresh Food</p>
+                    </div>
+                    <a href=""><button class="findnow">Find Now</button></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- order end -->
+
+
+    <!-- selling -->
+    <div class="selling">
+
+        <div class="container p-0">
+            <div class="row g-0">
+                
+                <!-- Chapdagi sidebar (katta div) -->
+                <div class="col-3 p-4 sidebar market-card d-flex flex-column gap-3 align-items-center">
+
+                    <div class="sidebar-img">
+                        <img src="./img/sidebar.png" alt="">
+                    </div>
+
+                        <div class="volume-options">
+                            <input type="radio" name="volume" id="vol10" value="10" checked>
+                            <label for="vol10" class="vol-btn">3 <br> DAY</label>
+
+                            <input type="radio" name="volume" id="vol30" value="30">
+                            <label for="vol30" class="vol-btn">16 HOUR</label>
+
+                            <input type="radio" name="volume" id="vol50" value="50">
+                            <label for="vol50" class="vol-btn">25 MIN</label>
+
+                            <input type="radio" name="volume" id="vol100" value="100">
+                            <label for="vol100" class="vol-btn">10 <br> SCE</label>
+                        </div>
+
+                    <div class="sidebar-texts d-flex flex-column gap-1">
+
+                        <h2>Fresh Black Coffee </h2>
+                        <p>There are many variations of a passages of Lorem Ipsum available</p>
+                        <div class="sidebar-price d-flex gap-2">
+                            <h3>$ 25.00</h3>
+                            <span>$20.00</span>
+                        </div>
+
+                        <div class="sidebar-cart d-flex gap-2 justify-content-between">
+
+                            <a href=""><button class="btn-s d-flex gap-2 justify-content-center align-items-center"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button></a>
+
+                            <a href=""><img src="./img/add.png" alt=""></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- O'ngdagi grid (3x3) -->
+                <div class="col-8 p-3 main-content">
+
+                <div class="row g-3 h-100 d-flex gap-2">
+                    
+                    <!-- 1-qator -->
+                    <div class="col-12 d-flex flex-column justify-content-center">
+                        <div class="sell-title">
+                            <h2><span>Best Selling</span></h2>
+                        </div>
+
+                        <div class="sell-links d-flex gap-5 justify-content-center">
+                            <a href="">Fruits</a>        
+                            <a href="">Vegetable</a>        
+                            <a href="">Meal</a>        
+                            <a href="">Milk</a>        
+                            <a href="">Cakes</a>
+                            <a href="">Drinks</a>        
+                        </div>
+                    </div>
+
+                    <!-- 2-qator: 3 ta kichik div -->
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/oil.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Low Peanut Oil</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 25.00</h3>
+                                <span>$20.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(05)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s2.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Prime Beef</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 35.00</h3>
+                                <span>$28.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(04)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s3.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Mulberry</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 25.00</h3>
+                                <span>$20.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(35)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    
+
+                    <!-- 3-qator: 3 ta kichik div (lekin faqat 2 tasi ko'rinadi, uchinchisi bo'sh) -->
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s4.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Coconut Milk</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 8.00</h3>
+                                <span>$6.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(10)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s5.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Cream Cake</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 17.00</h3>
+                                <span>$12.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(02)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s6.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Crown Daisy</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 22.00</h3>
+                                <span>$15.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(23)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s7.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Delicious Milk</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 12.00</h3>
+                                <span>$8.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(16)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s8.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Fresh Apple</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 12.00</h3>
+                                <span>$8.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(08)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s9.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Chicken Meat</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 15.00</h3>
+                                <span>$10.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(19)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s10.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Fresh Fish</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 18.00</h3>
+                                <span>$12.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(01)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s11.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Mix Ready Juc</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 15.00</h3>
+                                <span>$8.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(09)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col sell-box d-flex gap-2">
+                        <div class="sell-img">
+                            <img src="./img/s12.png" alt="">
+                        </div>
+                        <div class="sb-texts flex-column">
+
+                            <h4>Kiwifruit Food</h4>
+                            <div class="sb-price d-flex gap-1">
+                                <h3>$ 8.00</h3>
+                                <span>$5.00</span>
+                            </div>
+                            <a href=""><button>Buy Now</button></a>
+
+                            <div class="sb-star d-flex gap-1">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid disabled unstar fa-star"></i>
+                                <p>(09)</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- selling end -->
+
+
+    <!-- app -->
+    <div class="app">
+
+        <div class="container">
+            <div class="row justify-content-center align-items-center gap-2">
+
+            <div class="col app-texts d-flex flex-column gap-3">
+
+                <h1>Make your online shop sob ready with our mobile all</h1>
+                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour</p>
+
+                <div class="app-btn d-flex gap-3">
+                    
+                    <a href=""><img src="./img/googleplay.png" alt=""></a>
+                    <a href=""><img src="./img/appstore.png" alt=""></a>
+
+                </div>
+
+            </div>
+
+            <div class="col app-images">
+                <img src="./img/app screen.png" alt="">
+            </div>
+
+        </div>
+        </div>
+        
+
+    </div>
+    <!-- app end -->
+
+
+    <!-- footer -->
+    <div class="footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col foot-logo d-flex flex-column gap-3">
+                    <img src="./img/logo.png" alt="">
+                    <p>Sophisticated simplicity for the independent mind</p>
+                    <div class="foot-ico d-flex gap-1">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-behance"></i>
+                        <i class="fa-brands fa-dribbble"></i>
+                    </div>
+                </div>
+
+                <div class="col footer-links d-flex flex-column gap-2">
+                    <h4>Help & Information</h4>
+                    <span></span>
+                    <a href="">Pagination</a>
+                    <a href="">Terms & Conditions</a>
+                    <a href="">Contact</a>
+                    <a href="">Home Page</a>
+                    <a href="">Terms of use</a>
+                </div>
+
+                <div class="col footer-links d-flex flex-column gap-2">
+                    <h4>About Us</h4>
+                    <span></span>
+                    <a href="">Help Center</a>
+                    <a href="">Adress Store</a>
+                    <a href="">Privacy Policy</a>
+                    <a href="">Receivers & Amplifiers</a>
+                    <a href="">Clothings</a>
+                </div>
+
+                <div class="col footer-links d-flex flex-column gap-2">
+                    <h4>Categories</h4>
+                    <span></span>
+                    <a href="">DelDelivery</a>
+                    <a href="">Legal Notice</a>
+                    <a href="">Documentation</a>
+                    <a href="">Secure Payment</a>
+                    <a href="">Stores</a>
+                </div>
+
+            </div>
+
+            <div class="copyright d-flex justify-content-between">
+
+                <a href="">© Copyright 2022 | Woodbar By Graphicraz.</a>
+
+                <div class="copy-ico">
+                    
+                    <img src="./img/payment.png" alt="">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- footer end -->
+
+
+    <script src="./bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

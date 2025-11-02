@@ -1,0 +1,2453 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 0.1px solid red; */
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('./fonts/Sofia\ Pro\ Bold\ Az.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('./fonts/Sofia\ Pro\ Regular\ Az.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('./fonts/Sofia\ Pro\ Semi\ Bold\ Az.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Sofia Pro';
+  src: url('./fonts/Sofia\ Pro\ Light\ Az.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    border: none;
+}
+
+i{
+    cursor: pointer;
+}
+
+.navbar{
+    background-color: rgba(255, 255, 255, 1);
+    height: 110px;
+}
+
+.nav-container{
+    height: 100%;
+}
+
+.nav-log img{
+    width: 170px;
+    height: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-family: Jost;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.nav-links a:hover{
+    color: rgba(226, 26, 67, 1);
+    transition: 0.3s ease;
+    font-weight: 800;
+}
+
+.search{
+    height: 50px;
+}
+
+#search-bar{
+    padding: 15px;
+    background-color: rgba(226, 26, 67, 0.1);
+    border: none;
+}
+
+#search-bar:focus {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+
+.search i{
+    width: 50px;
+    background-color: rgba(226, 26, 67, 1);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.nav-ico i{
+    font-size: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(226, 26, 67, 0.1);
+    color: rgba(226, 26, 67, 1);
+}
+
+.navbar-toggler { display: none !important; }
+
+@media (max-width: 767.98px) {
+  .navbar-toggler { display: inline-flex !important; }
+}
+
+/* navbar end */
+
+.header{
+    background-image: url(./img/header.png);
+    height: 650px;
+    overflow: hidden;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.h-texts h1{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 64px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.header-body{
+    margin-top: 80px;
+}
+
+.h-texts p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.buynow{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding: 14px 30px 14px 30px;
+    background-color: rgba(226, 26, 67, 1);
+    border: none;
+}
+
+.seemore{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding: 14px 30px 14px 30px;
+    background-color: rgba(226, 26, 67, 1);
+    border: none;
+}
+
+.seemore:hover ,
+.buynow:hover
+{
+    padding: 14px 30px 14px 30px;
+    background-color: rgba(255, 255, 255, 1);
+    color: rgba(226, 26, 67, 1);
+    border: 1px solid rgba(226, 26, 67, 1);
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+/* header end */
+
+.food-cont{
+    margin-top: -4%;
+}
+
+.foods{
+    height: 130px;
+    width: 80%;
+}
+
+.food img{
+    height: 52px;
+    width: 52px;
+}
+
+.food p{
+    font-family: Sofia Pro;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(102, 102, 102, 1);
+}
+
+/* foods end */
+
+.products{
+    background-color: rgba(247, 247, 247, 1);
+}
+
+.hero-card{
+    padding: 12px;
+}
+
+.hero-text h2{
+    font-family: Sofia Pro;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+}
+
+.hero-text button{
+    padding: 12px 25px 12px 25px;
+    background-color: rgba(226, 26, 67, 0.1);
+    color: rgba(226, 26, 67, 1);
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.hero-card img{
+    width: 255px;
+}
+
+.p-card{
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.p-ico{
+    width: 70%;
+    padding: 10px;
+    margin-top: -18px;
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: rgba(255, 255, 255, 1);
+}
+
+.p-ico i{
+    font-size: 20px;
+}
+
+.p-ico i:hover{
+    color: rgba(226, 26, 67, 1);
+    transition: 0.3s ease;
+}
+
+.p-card-items p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.p-price h4{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.p-price span{
+    text-decoration: line-through;
+}
+
+.p-price b{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.products .box {
+  height: 100%;
+}
+
+.products .tall {
+  height: auto; 
+}
+
+.new-product{
+    padding: 20px;
+}
+
+.p-img{
+    height: 268px;
+}
+
+.p-img img{
+    height: 100%;
+}
+
+/* products end */
+
+.beef{
+    margin-top: 140px;
+}
+
+.beef-img{
+    position: relative;
+}
+
+.linee{
+    position: absolute;
+    margin-bottom: 3%;
+    margin-right: 3%;
+}
+
+.delivery{
+    position: absolute;
+    margin-bottom: 50%;
+    margin-right: 35%;
+}
+
+.beef-texts h1{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 60px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.beef-texts b{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-decoration: line-through;
+    color: rgba(102, 102, 102, 1);
+}
+
+.beef-texts span{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: black;
+    text-decoration: none;
+}
+
+.b-shopnow{
+    padding: 15px 23px 15px 23px;
+    border: 1px solid rgba(226, 26, 67, 1);
+    background-color: rgba(255, 255, 255, 1);
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: rgba(226, 26, 67, 1);
+}
+
+.beef-row{
+    padding-bottom: 70px;
+}
+
+/* beef end */
+
+.market{
+    background-color: rgba(247, 247, 247, 1);
+    padding-bottom: 100px;
+}
+
+.m-row{
+    background-color: rgba(247, 247, 247, 1);
+}
+
+.section-title {
+    margin-top: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title span {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  position: relative;
+}
+
+.section-title span::before,
+.section-title span::after {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background-color: #777;
+  margin: 0 15px;
+  vertical-align: middle;
+}
+
+.section-title h2{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.market-links a{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(102, 102, 102, 1);
+    text-decoration: none;
+}
+
+.market-links{
+    margin-top: 20px;
+}
+
+.market-links a:hover{
+    font-family: Sofia Pro;
+    font-weight: 700;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: rgba(226, 26, 67, 1);
+}
+
+.market-cards{
+    margin-top: 40px;
+}
+
+
+.m-card{
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 1);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.m-ico{
+    margin-bottom: 38%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    position: absolute;
+    width: 70%;
+    padding: 10px;
+    margin-top: -18px;
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: rgba(255, 255, 255, 1);
+}
+
+.m-card:hover .m-ico {
+  opacity: 1;
+}
+
+.m-ico i{
+    font-size: 20px;
+}
+
+.m-ico i:hover{
+    color: rgba(226, 26, 67, 1);
+    transition: 0.3s ease;
+}
+
+.m-card-items p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.m-price h4{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.m-price span{
+    text-decoration: line-through;
+}
+
+.m-price b{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.m-img{
+    height: 268px;
+}
+
+.m-img img{
+    height: 100%;
+}
+
+.m-button{
+    padding: 40px;
+}
+
+.button-back button{
+    background-color: transparent;
+    padding: 14px 16px 14px 16px;
+    border: 1px solid rgba(226, 26, 67, 1);
+    color: rgba(226, 26, 67, 1);
+}
+
+.button-prev button{
+    background-color: transparent;
+    padding: 14px 16px 14px 16px;
+    border: 1px solid rgba(226, 26, 67, 1);
+    color: rgba(226, 26, 67, 1);
+}
+
+.button-back button:hover{
+    background-color: rgba(226, 26, 67, 1);
+    color: rgba(255, 255, 255, 1);
+    transition: 0.3s ease;
+}
+
+.button-prev button:hover{
+    background-color: rgba(226, 26, 67, 1);
+    color: rgba(255, 255, 255, 1);
+    transition: 0.3s ease;
+}
+
+/* market end */
+
+.orders{
+    padding: 70px;
+}
+
+.order-txt h1{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 54px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+    /* position: relative; */
+}
+
+.order-txt p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 146%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.order-card{
+    box-sizing: border-box;
+}
+
+.order-card img{
+    width: 100%;
+}
+
+.checkout i{
+    font-size: 16px;
+}
+
+.checkout p{
+    font-family: Sofia Pro;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 146%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.findnow{
+    padding: 12px 21px 12px 21px;
+    border: 1px solid rgba(226, 26, 67, 1);
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: rgba(226, 26, 67, 1);
+    background-color: transparent;
+}
+
+.vector-h{
+    position: absolute;
+    margin-top: 4%;
+}
+
+/* order end */
+
+
+/*  */
+
+.selling{
+    background-color: rgba(247, 247, 247, 1);
+    padding: 30px;
+}
+
+.sell-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sell-title span {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  position: relative;
+}
+
+.sell-title span::before,
+.sell-title span::after {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background-color: #777;
+  /* margin: 0 15px; */
+  vertical-align: middle;
+}
+
+.sell-title h2{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.sell-links a{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(102, 102, 102, 1);
+    text-decoration: none;
+}
+
+.sell-links{
+    margin-top: 20px;
+}
+
+.sell-links a:hover{
+    font-family: Sofia Pro;
+    font-weight: 700;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: rgba(226, 26, 67, 1);
+}
+
+/*  */
+
+.market-card {
+    height: fit-content;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.market-card .volume-options {
+    display: flex;
+    gap: 10px;
+}
+
+.market-card input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.market-card .vol-btn {
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border: none;
+    color: rgba(226, 26, 67, 1);
+    background: rgba(226, 26, 67, 0.15);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: inset 0 0 6px rgba(255,255,255,0.05);
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.market-card input[type="radio"]:checked + .vol-btn {
+    background: rgba(226, 26, 67, 0.15);
+    color: rgb(199, 10, 48);
+    font-weight: 200;
+    border: none;
+}
+
+/*  */
+
+.sidebar-texts h2{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.sidebar-texts p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.sidebar-price h3{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: line-through;
+    color: rgba(102, 102, 102, 1);
+}
+
+.sidebar-price span{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(226, 26, 67, 1);
+}
+
+.sidebar-cart{
+    margin-top: 10px;
+}
+
+.sidebar-cart button{
+    padding: 14px 33px 14px 33px;
+    height: 50px !important;
+    background-color: rgba(226, 26, 67, 1);
+    border: none;
+    font-family: Sofia Pro;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.sidebar-cart a{
+    text-decoration: none;
+}
+
+.sidebar-cart img{
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    color: rgba(226, 26, 67, 1);
+    background-color: rgba(226, 26, 67, 0.2);
+    cursor: pointer;
+}
+
+.sidebar-cart a{
+    text-decoration: none;
+}
+
+/*  */
+
+.sell-box{
+    height: fit-content;
+    width: fit-content;
+    background-color: rgba(255, 255, 255, 1);
+    padding: 10px !important;
+}
+
+.sell-img{
+    width: 111px;
+    height: 119px;
+    box-sizing: border-box;
+}
+
+.sell-img img{
+    width: 100%;
+}
+
+.sb-texts{
+    display: inline-block;
+    height: fit-content;
+}
+
+.sb-texts h4{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.sb-price h3{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: line-through;
+    color: rgba(102, 102, 102, 1);
+}
+
+.sb-price span{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13.21px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(226, 26, 67, 1);
+}
+
+.sb-texts button{
+    padding: 15px 25px 15px 25px;
+    background-color: transparent;
+    border: 1px solid rgba(226, 26, 67, 1);
+    font-family: Sofia Pro;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(226, 26, 67, 1);
+    width: 102px !important;
+    height: 45px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sb-texts a{
+    text-decoration: none;
+}
+
+.sb-texts button:hover{
+    background-color: rgba(226, 26, 67, 1);
+    color: rgba(255, 255, 255, 1);
+    transition: 0.3s ease;
+}
+
+.sb-star{
+    margin-top: 8px;
+}
+
+.sb-star i{
+    font-size: 8px;
+    width: 8px;
+    height: 8px;
+}
+
+.sb-star p{
+    font-family: Sofia Pro;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 8px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: auto;
+    height: 8px;
+    color: rgba(226, 26, 67, 1);
+}
+
+.fa-star{
+    color: rgba(226, 26, 67, 1);
+}
+
+.unstar{
+    color: rgb(238, 110, 135);
+}
+
+/* end */
+
+.app{
+    padding: 70px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.app-texts h1{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 45px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.app-texts p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+/* app end */
+
+.footer{
+    background-color: rgba(247, 247, 247, 1);
+    padding: 90px 90px 30px 90px;
+}
+
+.foot-logo img{
+    height: 20px;
+    width: 170px;
+}
+
+.foot-logo p{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 190%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.foot-ico i{
+    font-size: 16px;
+}
+
+.foot-ico i:hover{
+    color: rgba(226, 26, 67, 1);
+    transition: 0.3s ease;
+}
+
+.footer-links a{
+    text-decoration: none;
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 190%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+}
+
+.footer-links h4{
+    font-family: Sofia Pro;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 190%;
+    letter-spacing: 0%;
+    color: rgba(51, 51, 51, 1);
+}
+
+.footer-links span{
+    width: 50px;
+    border: 1px solid rgba(102, 102, 102, 1);
+}
+
+.copyright{
+    margin-top: 40px;
+}
+
+.copyright a{
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 190%;
+    letter-spacing: 0%;
+    color: rgba(102, 102, 102, 1);
+    text-decoration: none;
+}
+
+/* the end */
+
+/* ========================================
+   PROFESSIONAL RESPONSIVE DESIGN
+   Faqat yangi responsive kodlar - eski kodga tegmaydi
+   ======================================== */
+
+/* ========================================
+   GLOBAL RESPONSIVE SETTINGS
+   ======================================== */
+@media (max-width: 1400px) {
+    .container {
+        max-width: 1200px;
+        padding: 0 20px;
+    }
+}
+
+/* ========================================
+   1200px - LARGE TABLETS & SMALL DESKTOPS
+   ======================================== */
+@media (max-width: 1200px) {
+    /* Navbar adjustments */
+    .nav-links {
+        gap: 1.5rem !important;
+    }
+    
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    /* Header responsive */
+    .h-texts h1 {
+        font-size: 52px;
+        line-height: 150%;
+    }
+
+    .h-texts p {
+        font-size: 15px;
+    }
+
+    .header {
+        height: 600px;
+    }
+
+    /* Products grid */
+    .products .col-md-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .products .col-md-9 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    /* Beef section */
+    .beef-texts h1 {
+        font-size: 48px;
+    }
+
+    .delivery {
+        margin-bottom: 45%;
+        margin-right: 30%;
+    }
+
+    /* Selling section - sidebar width */
+    .selling .col-3 {
+        flex: 0 0 35%;
+        max-width: 35%;
+    }
+
+    .selling .col-8 {
+        flex: 0 0 65%;
+        max-width: 65%;
+    }
+
+    /* App section */
+    .app-texts h1 {
+        font-size: 38px;
+        line-height: 60px;
+    }
+
+    .app-images img {
+        max-width: 450px;
+    }
+
+    /* Footer columns */
+    .footer .col {
+        flex: 0 0 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+        margin-bottom: 30px;
+    }
+}
+
+/* ========================================
+   992px - TABLETS
+   ======================================== */
+@media (max-width: 992px) {
+    /* Navbar - hide desktop menu */
+    .nav-links {
+        display: none !important;
+    }
+
+    .search {
+        display: none !important;
+    }
+
+    .navbar-toggler {
+        display: inline-flex !important;
+    }
+
+    /* Header */
+    .header {
+        height: 500px;
+        background-position: 65% center;
+    }
+
+    .header-body {
+        margin-top: 60px;
+    }
+
+    .h-texts {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .h-texts h1 {
+        font-size: 44px;
+        line-height: 140%;
+    }
+
+    .h-texts p {
+        font-size: 15px;
+    }
+
+    .h-btn {
+        justify-content: center;
+    }
+
+    .head-img {
+        display: none !important;
+    }
+
+    /* Foods section */
+    .foods {
+        width: 95%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .food {
+        flex: 0 0 calc(25% - 15px);
+        max-width: calc(25% - 15px);
+    }
+
+    /* Products */
+    .new-product {
+        padding: 15px;
+    }
+
+    .p-card, .m-card {
+        min-height: 380px;
+    }
+
+    /* Beef section - stack vertically */
+    .beef-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .beef-img {
+        justify-content: center;
+        margin-bottom: 0;
+    }
+
+    .beef-img img {
+        max-width: 400px;
+    }
+
+    .delivery, .linee {
+        display: none !important;
+    }
+
+    .beef-texts {
+        align-items: center;
+    }
+
+    .beef-texts h1 {
+        font-size: 42px;
+        text-align: center;
+    }
+
+    /* Market links */
+    .market-links {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .market-links a {
+        font-size: 15px;
+    }
+
+    /* Market cards - 2 columns */
+    .market-row {
+        justify-content: center;
+    }
+
+    .m-card {
+        flex: 0 0 calc(50% - 15px);
+        max-width: calc(50% - 15px);
+    }
+
+    /* Orders section */
+    .orders {
+        padding: 50px 20px;
+    }
+
+    .order-row {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .order-txt h1 {
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .order-txt {
+        align-items: center;
+        text-align: center;
+    }
+
+    .checkout {
+        flex-direction: column;
+        gap: 1rem !important;
+    }
+
+    /* Selling section */
+    .selling .col-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        order: 1;
+    }
+
+    .selling .col-8 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        order: 2;
+    }
+
+    .sidebar {
+        margin-bottom: 30px;
+    }
+
+    .sell-box {
+        flex: 0 0 calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+
+    .sell-links {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    /* App section */
+    .app {
+        padding: 50px 20px;
+    }
+
+    .app .row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .app-texts {
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .app-texts h1 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+
+    .app-btn {
+        justify-content: center;
+    }
+
+    .app-images {
+        text-align: center;
+    }
+
+    .app-images img {
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 60px 30px 30px;
+    }
+
+    .footer .row {
+        justify-content: space-between;
+    }
+
+    .footer .col {
+        flex: 0 0 calc(50% - 15px);
+        max-width: calc(50% - 15px);
+    }
+
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+/* ========================================
+   768px - LARGE MOBILE / SMALL TABLETS
+   ======================================== */
+@media (max-width: 768px) {
+    /* Navbar */
+    .navbar {
+        height: 90px;
+        padding: 0 15px;
+    }
+
+    .nav-logo img {
+        width: 140px;
+        height: 17px;
+    }
+
+    .nav-ico {
+        display: none !important;
+    }
+
+    /* Header */
+    .header {
+        height: 450px;
+    }
+
+    .h-texts h1 {
+        font-size: 36px;
+        line-height: 130%;
+    }
+
+    .h-texts p {
+        font-size: 14px;
+    }
+
+    .buynow, .seemore {
+        padding: 12px 24px;
+        font-size: 15px;
+    }
+
+    /* Foods - horizontal scroll */
+    .food-cont {
+        margin-top: -6%;
+    }
+
+    .foods {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 20px;
+        padding: 15px 10px;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(226, 26, 67, 0.3) transparent;
+    }
+
+    .foods::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .foods::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .foods::-webkit-scrollbar-thumb {
+        background-color: rgba(226, 26, 67, 0.3);
+        border-radius: 10px;
+    }
+
+    .food {
+        flex: 0 0 100px;
+        min-width: 100px;
+    }
+
+    .food img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .food p {
+        font-size: 13px;
+    }
+
+    /* Products */
+    .p-card {
+        min-height: 350px;
+    }
+
+    .p-img {
+        height: 220px;
+    }
+
+    .hero-card img {
+        width: 200px;
+    }
+
+    /* Beef */
+    .beef {
+        margin-top: 80px;
+    }
+
+    .beef-texts h1 {
+        font-size: 36px;
+        line-height: 140%;
+    }
+
+    .beef-texts b,
+    .beef-texts span {
+        font-size: 26px;
+    }
+
+    /* Market */
+    .section-title span {
+        font-size: 24px;
+    }
+
+    .section-title span::before,
+    .section-title span::after {
+        width: 20px;
+        height: 2px;
+    }
+
+    .market-links a {
+        font-size: 14px;
+    }
+
+    /* Market cards - stay 2 columns */
+    .m-card {
+        flex: 0 0 calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+
+    .m-img {
+        height: 220px;
+    }
+
+    /* Orders */
+    .order-txt h1 {
+        font-size: 36px;
+    }
+
+    .vector-h {
+        display: none;
+    }
+
+    /* Selling */
+    .sidebar {
+        padding: 20px;
+    }
+
+    .sidebar-img img {
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .sell-title span {
+        font-size: 24px;
+    }
+
+    .sell-box {
+        flex: 0 0 calc(50% - 8px);
+        max-width: calc(50% - 8px);
+    }
+
+    /* App */
+    .app-texts h1 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .app-btn img {
+        width: 140px;
+    }
+
+    /* Footer */
+    .footer .col {
+        flex: 0 0 calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+
+    .foot-logo img {
+        width: 150px;
+        height: 18px;
+    }
+
+    .footer-links h4 {
+        font-size: 18px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   576px - MOBILE LANDSCAPE
+   ======================================== */
+@media (max-width: 576px) {
+    /* Navbar */
+    .navbar {
+        height: 75px;
+        padding: 0 12px;
+    }
+
+    .nav-container {
+        padding: 0 8px;
+    }
+
+    .nav-logo img {
+        width: 125px;
+        height: 16px;
+    }
+
+    .navbar-toggler {
+        padding: 6px 10px;
+        font-size: 18px;
+    }
+
+    .navbar-toggler-icon {
+        width: 22px;
+        height: 22px;
+    }
+
+    .offcanvas-header {
+        padding: 15px 20px;
+    }
+
+    .offcanvas-title {
+        font-size: 18px;
+    }
+
+    .offcanvas-body {
+        padding: 20px;
+    }
+
+    .nav-item {
+        padding: 8px 0;
+    }
+
+    .nav-link {
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+
+    /* Header */
+    .header {
+        height: 400px;
+        background-position: 70% center;
+    }
+
+    .header-body {
+        margin-top: 50px;
+    }
+
+    .h-texts h1 {
+        font-size: 30px;
+        line-height: 125%;
+    }
+
+    .h-texts p {
+        font-size: 13px;
+        line-height: 150%;
+    }
+
+    .h-btn {
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    .buynow, .seemore {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /* Foods */
+    .food-cont {
+        margin-top: -8%;
+    }
+
+    .foods {
+        gap: 15px;
+        padding: 12px 8px;
+    }
+
+    .food {
+        flex: 0 0 85px;
+        min-width: 85px;
+    }
+
+    .food img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .food p {
+        font-size: 12px;
+    }
+
+    /* Products */
+    .new-product h2 {
+        font-size: 20px;
+    }
+
+    .p-card-items p {
+        font-size: 16px;
+    }
+
+    .p-price h4 {
+        font-size: 18px;
+    }
+
+    .p-ico {
+        width: 60%;
+        padding: 8px;
+    }
+
+    .p-ico i {
+        font-size: 18px;
+    }
+
+    /* Beef */
+    .beef {
+        margin-top: 60px;
+    }
+
+    .beef-row {
+        padding-bottom: 40px;
+    }
+
+    .beef-texts h1 {
+        font-size: 30px;
+    }
+
+    .beef-texts b,
+    .beef-texts span {
+        font-size: 24px;
+    }
+
+    .b-shopnow {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+
+    /* Market */
+    .market {
+        padding-bottom: 60px;
+    }
+
+    .section-title {
+        margin-top: 50px;
+    }
+
+    .section-title span {
+        font-size: 20px;
+    }
+
+    .section-title span::before,
+    .section-title span::after {
+        width: 15px;
+        margin: 0 10px;
+    }
+
+    .market-links {
+        gap: 10px;
+    }
+
+    .market-links a {
+        font-size: 13px;
+    }
+
+    .m-card {
+        flex: 0 0 calc(50% - 8px);
+        max-width: calc(50% - 8px);
+        min-height: 320px;
+    }
+
+    .m-img {
+        height: 180px;
+    }
+
+    .m-card-items p {
+        font-size: 15px;
+    }
+
+    .m-price h4 {
+        font-size: 18px;
+    }
+
+    .m-ico {
+        width: 60%;
+        padding: 8px;
+    }
+
+    .m-ico i {
+        font-size: 18px;
+    }
+
+    /* Orders */
+    .orders {
+        padding: 40px 15px;
+    }
+
+    .order-txt h1 {
+        font-size: 28px;
+        line-height: 130%;
+    }
+
+    .order-txt p {
+        font-size: 14px;
+    }
+
+    .checkout p {
+        font-size: 14px;
+    }
+
+    .findnow {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+    /* Selling */
+    .selling {
+        padding: 20px 15px;
+    }
+
+    .sidebar {
+        padding: 15px;
+    }
+
+    .sidebar-texts h2 {
+        font-size: 20px;
+    }
+
+    .sidebar-texts p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .sidebar-cart button {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+    .sell-title span {
+        font-size: 20px;
+    }
+
+    .sell-links {
+        gap: 8px;
+    }
+
+    .sell-links a {
+        font-size: 13px;
+    }
+
+    .sell-box {
+        flex: 0 0 calc(50% - 6px);
+        max-width: calc(50% - 6px);
+        padding: 8px !important;
+    }
+
+    .sell-img {
+        width: 90px;
+        height: 95px;
+    }
+
+    .sb-texts h4 {
+        font-size: 13px;
+    }
+
+    .sb-texts button {
+        width: 90px !important;
+        height: 38px !important;
+        font-size: 11px;
+        padding: 10px 18px;
+    }
+
+    /* App */
+    .app {
+        padding: 40px 15px;
+    }
+
+    .app-texts h1 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .app-texts p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .app-btn {
+        gap: 12px;
+    }
+
+    .app-btn img {
+        width: 130px;
+    }
+
+    .app-images img {
+        max-width: 280px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 50px 20px 20px;
+    }
+
+    .footer .col {
+        flex: 0 0 calc(50% - 8px);
+        max-width: calc(50% - 8px);
+    }
+
+    .foot-logo img {
+        width: 130px;
+        height: 16px;
+    }
+
+    .foot-logo p {
+        font-size: 14px;
+    }
+
+    .footer-links h4 {
+        font-size: 16px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+        line-height: 170%;
+    }
+
+    .copyright a {
+        font-size: 13px;
+    }
+
+    .copy-ico img {
+        max-width: 200px;
+    }
+}
+
+/* ========================================
+   480px - SMALL MOBILE
+   ======================================== */
+@media (max-width: 480px) {
+    /* Navbar */
+    .navbar {
+        height: 70px;
+        padding: 0 12px;
+    }
+
+    .nav-logo img {
+        width: 110px;
+        height: 14px;
+    }
+
+    /* Header */
+    .header {
+        margin: 65px;
+        height: 380px;
+        background-position: 75% center;
+    }
+
+    .header-body {
+        margin-top: 40px;
+        padding: 0 10px;
+    }
+
+    .h-texts h1 {
+        font-size: 26px;
+        line-height: 120%;
+    }
+
+    .h-texts p {
+        font-size: 12px;
+        line-height: 145%;
+    }
+
+    .h-btn {
+        gap: 10px;
+    }
+
+    .buynow, .seemore {
+        padding: 9px 16px;
+        font-size: 13px;
+    }
+
+    /* Foods */
+    .food-cont {
+        margin-top: -10%;
+    }
+
+    .foods {
+        gap: 12px;
+        padding: 10px 5px;
+    }
+
+    .food {
+        flex: 0 0 75px;
+        min-width: 75px;
+    }
+
+    .food img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .food p {
+        font-size: 11px;
+    }
+
+    /* Products */
+    .products {
+        padding: 30px 0;
+    }
+
+    .new-product {
+        padding: 12px;
+    }
+
+    .new-product h2 {
+        font-size: 18px;
+    }
+
+    .hero-card img {
+        width: 180px;
+    }
+
+    .hero-text h2 {
+        font-size: 26px;
+    }
+
+    .hero-text button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .p-card {
+        min-height: 300px;
+        padding: 10px;
+    }
+
+    .p-img {
+        height: 160px;
+    }
+
+    .p-card-items p {
+        font-size: 14px;
+    }
+
+    .p-price h4 {
+        font-size: 16px;
+    }
+
+    .p-ico {
+        width: 55%;
+        padding: 7px;
+    }
+
+    .p-ico i {
+        font-size: 16px;
+    }
+
+    /* Beef */
+    .beef {
+        margin-top: 50px;
+    }
+
+    .beef-row {
+        padding-bottom: 30px;
+    }
+
+    .beef-img img {
+        max-width: 280px;
+    }
+
+    .beef-texts h1 {
+        font-size: 26px;
+        line-height: 135%;
+    }
+
+    .beef-texts b,
+    .beef-texts span {
+        font-size: 20px;
+    }
+
+    .b-shopnow {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+    /* Market */
+    .market {
+        padding-bottom: 50px;
+    }
+
+    .section-title {
+        margin-top: 40px;
+    }
+
+    .section-title span {
+        font-size: 18px;
+    }
+
+    .section-title span::before,
+    .section-title span::after {
+        width: 12px;
+        height: 2px;
+        margin: 0 8px;
+    }
+
+    .market-links {
+        gap: 8px;
+        padding: 0 5px;
+    }
+
+    .market-links a {
+        font-size: 12px;
+    }
+
+    .market-cards {
+        margin-top: 30px;
+    }
+
+    .m-card {
+        flex: 0 0 calc(50% - 6px);
+        max-width: calc(50% - 6px);
+        min-height: 280px;
+        padding: 8px;
+    }
+
+    .m-img {
+        height: 150px;
+    }
+
+    .m-card-items p {
+        font-size: 13px;
+    }
+
+    .m-price h4 {
+        font-size: 16px;
+    }
+
+    .m-ico {
+        width: 55%;
+        padding: 6px;
+    }
+
+    .m-ico i {
+        font-size: 16px;
+    }
+
+    .m-button {
+        padding: 30px 10px;
+    }
+
+    .button-back button,
+    .button-prev button {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    /* Orders */
+    .orders {
+        padding: 30px 12px;
+    }
+
+    .order-txt h1 {
+        font-size: 24px;
+        line-height: 125%;
+    }
+
+    .order-txt p {
+        font-size: 13px;
+        line-height: 140%;
+    }
+
+    .checkout {
+        gap: 8px !important;
+    }
+
+    .checkout p {
+        font-size: 13px;
+    }
+
+    .checkout i {
+        font-size: 14px;
+    }
+
+    .findnow {
+        padding: 9px 16px;
+        font-size: 14px;
+    }
+
+    /* Selling */
+    .selling {
+        padding: 15px 10px;
+    }
+
+    .sidebar {
+        padding: 12px;
+    }
+
+    .sidebar-img img {
+        max-width: 200px;
+    }
+
+    .volume-options {
+        gap: 6px !important;
+    }
+
+    .vol-btn {
+        width: 42px !important;
+        height: 42px !important;
+        font-size: 13px !important;
+    }
+
+    .sidebar-texts h2 {
+        font-size: 18px;
+    }
+
+    .sidebar-texts p {
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    .sidebar-price h3,
+    .sidebar-price span {
+        font-size: 17px;
+    }
+
+    .sidebar-cart button {
+        padding: 10px 20px;
+        font-size: 13px;
+        height: 42px !important;
+    }
+
+    .sidebar-cart img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .sell-title span {
+        font-size: 18px;
+    }
+
+    .sell-links {
+        gap: 6px;
+    }
+
+    .sell-links a {
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 10px !important;
+    }
+
+    .sell-box {
+        flex: 0 0 calc(50% - 5px);
+        max-width: calc(50% - 5px);
+        padding: 6px !important;
+    }
+
+    .sell-img {
+        width: 80px;
+        height: 85px;
+    }
+
+    .sb-texts h4 {
+        font-size: 12px;
+    }
+
+    .sb-price h3,
+    .sb-price span {
+        font-size: 12px;
+    }
+
+    .sb-texts button {
+        width: 80px !important;
+        height: 34px !important;
+        font-size: 10px;
+        padding: 8px 14px;
+    }
+
+    .sb-star {
+        margin-top: 6px;
+    }
+
+    .sb-star i {
+        font-size: 7px;
+    }
+
+    .sb-star p {
+        font-size: 7px;
+    }
+
+    /* App */
+    .app {
+        padding: 35px 12px;
+    }
+
+    .app-texts h1 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+
+    .app-texts p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .app-btn {
+        gap: 10px;
+    }
+
+    .app-btn img {
+        width: 120px;
+    }
+
+    .app-images img {
+        max-width: 240px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 15px 15px;
+    }
+
+    .footer .col {
+        flex: 0 0 calc(50% - 6px);
+        max-width: calc(50% - 6px);
+    }
+
+    .foot-logo img {
+        width: 120px;
+        height: 15px;
+    }
+
+    .foot-logo p {
+        font-size: 13px;
+        line-height: 175%;
+    }
+
+    .foot-ico i {
+        font-size: 14px;
+    }
+
+    .footer-links h4 {
+        font-size: 15px;
+        line-height: 175%;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+        line-height: 165%;
+    }
+
+    .copyright {
+        margin-top: 25px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .copyright a {
+        font-size: 12px;
+    }
+
+    .copy-ico img {
+        max-width: 180px;
+    }
+}
+
+/* ========================================
+   360px - EXTRA SMALL MOBILE
+   ======================================== */
+@media (max-width: 360px) {
+    .h-texts h1 {
+        font-size: 22px;
+    }
+
+    .food {
+        flex: 0 0 65px;
+        min-width: 65px;
+    }
+
+    .food img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .food p {
+        font-size: 10px;
+    }
+
+    .m-card,
+    .sell-box {
+        flex: 0 0 calc(50% - 4px);
+        max-width: calc(50% - 4px);
+    }
+
+    .sell-img {
+        width: 70px;
+        height: 75px;
+    }
+
+    .app-texts h1 {
+        font-size: 22px;
+        line-height: 32px;
+    }
+
+    .app-btn img {
+        width: 110px;
+    }
+}
+
+/* ========================================
+   SMOOTH TRANSITIONS
+   ======================================== */
+@media (prefers-reduced-motion: no-preference) {
+    * {
+        transition: all 0.3s ease;
+    }
+
+    .p-card,
+    .m-card,
+    .sell-box,
+    button,
+    a {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .p-card:hover,
+    .m-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(226, 26, 67, 0.15);
+    }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+    .navbar,
+    .footer,
+    .nav-ico,
+    button,
+    .sidebar-cart,
+    .m-ico,
+    .p-ico {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+    }
+
+    * {
+        color: black !important;
+    }
+}
